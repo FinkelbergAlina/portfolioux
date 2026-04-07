@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capsly - Finkelberg</title>
+  <meta name="description" content="Проект Capsly - приложение для учета лекарств и контроля самочувствия">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/project-detail.css">
+</head>
+<body>
+  <div class="page-wrapper page-wrapper-project">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">FINKELBERG</a>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="index.html">главная</a>
+        <a href="index.html#about">обо мне</a>
+        <a href="index.html#contacts">контакты</a>
+        <a href="projects.html" class="active">проекты</a>
+      </nav>
+      <a href="index.html#contacts" class="btn-write">написать</a>
+      <!-- Burger Menu Button -->
+      <button class="burger-menu" id="burger-menu" aria-label="Открыть меню">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+      <nav class="mobile-nav">
+        <a href="index.html">главная</a>
+        <a href="index.html#about" class="mobile-nav-link">обо мне</a>
+        <a href="index.html#contacts" class="mobile-nav-link">контакты</a>
+        <a href="projects.html" class="mobile-nav-link active">проекты</a>
+        <a href="index.html#contacts" class="btn-write-mobile">написать</a>
+      </nav>
+    </div>
+
+    <main class="main-content">
+      
+      <!-- Project Hero - единый тёмный цвет через CSS, без inline background -->
+      <section class="project-hero dark-section">
+        <div class="project-hero-content">
+          <a href="projects.html" class="btn-back" aria-label="Назад к проектам">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <div>
+            <h1 class="project-title">Capsly</h1>
+            <p class="project-subtitle">
+              Приложение помогает пользователям удобно вести учет принимаемых лекарств, контролировать график приёма <br> и отслеживать самочувствие, делая заботу о здоровье простой и наглядной.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Project Image -->
+      <div class="project-main-image">
+        <div class="image-placeholder">
+          <img src="images/capsly.jpg" alt="Алина Финкельберг">
+        </div>
+      </div>
+
+      <!-- Project Info -->
+      <section class="project-info">
+        <div class="project-info-grid">
+          <div class="info-column">
+            <h3>Задача</h3>
+            <p class="info-list-item">
+              Создать интуитивный и безопасный интерфейс, который позволит быстро добавлять лекарства, отслеживать приём 
+и визуально видеть изменения самочувствия, минимизируя ошибки и забывчивость.
+            </p>
+            <div class="info-column-sub">
+              <div class="info-item">
+                <h3>Участники</h3>
+                <span class="info-value">Лиза Телятникова</span>
+              </div>
+            </div>
+          </div>
+          <div class="info-column">
+            <h3>Клиент</h3>
+            <div class="info-item">
+              <span class="info-value">Учебная работа</span>
+            </div>
+            <div class="info-item info-item--mt">
+              <h3>Отрасль</h3>
+              <span class="info-value">Здоровье</span>
+            </div>
+            <div class="info-item info-item--mt">
+              <h3>Год</h3>
+              <span class="info-value">2025</span>
+            </div>
+          </div>
+          <div class="info-column">
+            <h3>Что сделано</h3>
+            <div class="info-list">
+              <span class="info-list-item">Исследование</span>
+              <span class="info-list-item">Прототипирование</span>
+              <span class="info-list-item">UI-дизайн</span>
+              <span class="info-list-item">Дизайн-система</span>
+              <span class="info-list-item">Адаптив</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- О проекте -->
+      <section class="project-section">
+        <div class="project-section-content">
+          <div class="project-section-text">
+            <h2 class="project-section-title">О проекте</h2>
+            <p class="project-section-description">
+              Приложение помогает следить за здоровьем: добавлять лекарства, получать напоминания, отслеживать 
+самочувствие <br> и даже заботиться о друзьях — смотреть
+их состояние и искать нужные препараты в аптеках.
+              <br><br>
+              Всё в одном месте, чтобы забота о здоровье была простой 
+ <br> и наглядной.
+            </p>
+          </div>
+          <div class="project-section-image">
+            <img src="images/6.jpg" alt="Алина Финкельберг">
+          </div>
+        </div>
+      </section>
+
+      <!-- Исследование -->
+      <section class="project-section">
+        <div class="project-section-content">
+          <div class="project-section-text">
+            <h2 class="project-section-title">Исследование</h2>
+            <p class="project-section-description">
+              Для понимания пользовательских задач были разработаны различные пользовательские потоки и карты CJM, чтобы отследить шаги при приёме лекарств, напоминаниях 
+и контроле самочувствия. 
+<br><br>
+Это позволило выявить ключевые точки внимания, определить приоритеты функций и понять, как сделать интерфейс максимально понятным и логичным.
+            </p>
+          </div>
+          <div class="project-section-image">
+            <img src="images/7.jpg" alt="Алина Финкельберг">
+          </div>
+        </div>
+      </section>
+
+      <!-- Прототипирование -->
+      <section class="project-section">
+        <div class="project-section-content">
+          <div class="project-section-text">
+            <h2 class="project-section-title">Прототипирование</h2>
+            <p class="project-section-description">
+              Прототипы помогают наглядно продемонстрировать, 
+как будет выглядеть сайт до того, как начнётся этап дизайна. Это позволяет понять, что будет на каждой странице.
+              <br><br>
+              Подход «Сначала структура и прототипы, потом дизайн» помог нам двигаться быстрее и точнее.
+            </p>
+          </div>
+          <div class="project-section-image">
+            <img src="images/8.jpg" alt="Алина Финкельберг">
+          </div>
+        </div>
+      </section>
+
+      <!-- Дизайн-система -->
+      <section class="project-section">
+        <div class="project-section-content">
+          <div class="project-section-text">
+            <h2 class="project-section-title">Дизайн-система</h2>
+            <p class="project-section-description">
+              Разработана единая дизайн-система: цвета, шрифты, иконки <br> и компоненты интерфейса.
+              <br><br>
+              Она обеспечивает консистентность и читаемость 
+ во всех экранах приложения, ускоряя дальнейшую разработку.
+            </p>
+          </div>
+          <div class="project-section-image">
+            <img src="images/9.jpg" alt="Алина Финкельберг">
+          </div>
+        </div>
+      </section>
+
+      <!-- Результат -->
+      <section class="project-section">
+        <div class="project-section-content">
+          <div class="project-section-text">
+            <h2 class="project-section-title">Результат</h2>
+            <p class="project-section-description">
+              Получилось комплексное приложение для контроля здоровья <br> и лекарств с интуитивной навигацией, системой напоминаний <br> и функцией отслеживания самочувствия друзей. 
+<br><br>
+Интерфейс адаптирован под мобильные устройства, прост
+<br> в использовании и визуально дружелюбен.
+            </p>
+          </div>
+          <div class="project-section-image">
+            <img src="images/10.jpg" alt="Алина Финкельберг">
+          </div>
+        </div>
+      </section>
+
+      <!-- Double Image Section -->
+      <section class="project-section-double">
+        <div class="double-image-grid">
+          <img src="images/11.jpg" alt="Алина Финкельберг">
+          <img src="images/12.jpg" alt="Алина Финкельберг">
+        </div>
+      </section>
+
+      <!-- Related Projects -->
+      <section class="related-projects">
+        <div class="related-projects-header">
+          <h2 class="related-projects-title">Проекты</h2>
+        </div>
+        <div class="related-projects-grid">
+          <div class="related-card">
+            <div class="related-card-label">
+              <button class="btn-nav" onclick="window.location.href='project-tihopod.html'">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M12 15L7 10L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              
+              <span class="related-label-text">Предыдущий</span>
+            </div>
+            <article class="project-card">
+            <a href="project-tihopod.html" class="project-card-link">
+              <div class="project-card-image" style="background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);">
+                <span class="project-tag tag tag-pink">веб-сервис</span>
+                <img src="images/tihopod.png" alt="Алина Финкельберг">
+                
+              </div>
+              <div class="project-card-info">
+                <h3 class="project-card-title">TihoPod</h3>
+                <p class="project-card-description">Сайт для аренды акустических кабин</p>
+              </div>
+            </a>
+          </article>
+          </div>
+          <!-- Правая карточка (Следующий): текст - точка - кнопка управляется CSS order -->
+          <div class="related-card">
+            <div class="related-card-label">
+              <span class="related-label-text">Следующий</span>
+              
+              <button class="btn-nav" onclick="window.location.href='project-handymark.html'" aria-label="Следующий проект">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M8 5L13 10L8 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <article class="project-card">
+            <a href="project-handymark.html" class="project-card-link">
+              <div class="project-card-image" style="background: linear-gradient(135deg, #FFF3E0 0%, #FFCC80 100%);">
+                <span class="project-tag tag tag-pink">лендинг</span>
+                <img src="images/handy.jpg" alt="Алина Финкельберг">
+              </div>
+              <div class="project-card-info">
+                <h3 class="project-card-title">HandyMark</h3>
+                <p class="project-card-description">Сайт по предоставлению услуг "Мастер на час"</p>
+              </div>
+            </a>
+          </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-left">
+          <span class="footer-logo">FINKELBERG</span>
+          <span class="footer-name">Финкельберг Алина</span>
+          <span class="footer-role">UX/UI дизайнер</span>
+          <p class="footer-disclaimer">* Instagram принадлежит компании Meta Platforms Inc., деятельность которой признана экстремистской и запрещена на территории РФ.</p>
+          <p class="footer-copyright">© finkelberg 2026 - Все права защищены</p>
+        </div>
+        <div class="footer-right">
+          <span class="footer-contacts-title">Контакты</span>
+          <div class="footer-contacts">
+            <a href="mailto:finkelbergalina@gmail.com">finkelbergalina@gmail.com</a>
+            <a href="https://t.me/g1lanz" target="_blank" rel="noopener noreferrer">telegram: @g1lanz</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
